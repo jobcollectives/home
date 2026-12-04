@@ -328,7 +328,7 @@
 
     <section class="inquiry section" id="inquiry" aria-labelledby="inquiry-heading">
       <div class="inquiry-copy reveal"><p class="section-label">Start the conversation</p><h2 id="inquiry-heading">Tell us what is taking your time.</h2><p>Share your priorities and we’ll discuss whether our managed VA model is a good fit. Your email app will open so you can send the request yourself.</p><div class="conversation-note"><strong>What we’ll cover</strong><p>Your priorities, the role you need, and the support level that fits.</p><p>Introductory conversation · No commitment</p></div><p class="direct-contact">Prefer email? <a href="mailto:connect@jobcollectives.com">connect@jobcollectives.com</a></p></div>
-      <form id="contact-form"><p class="form-heading">Tell us about your business</p><p class="tjc-inquiry-from-check" id="tjc-inquiry-from-check" hidden aria-live="polite">Your VA fit recommendation has been added below. Review or change anything before preparing your email.</p><p class="required-note">Prepare an email for our team. Fields marked * are required.</p>
+      <form id="contact-form"><p class="nexus-setup-status" role="status">Nexus lead intake is pending activation. This review copy does not send inquiries.</p><fieldset data-nexus-fields disabled style="display:contents;border:0;padding:0;margin:0"><p class="form-heading">Tell us about your business</p><p class="tjc-inquiry-from-check" id="tjc-inquiry-from-check" hidden aria-live="polite">Your VA fit recommendation has been added below. Review or change anything before preparing your email.</p><p class="required-note">Prepare an email for our team. Fields marked * are required.</p>
         <div class="field"><label for="firstName">First name *</label><input id="firstName" name="firstName" autocomplete="given-name" placeholder="Alex" required maxlength="80"></div>
         <div class="field"><label for="lastName">Last name *</label><input id="lastName" name="lastName" autocomplete="family-name" placeholder="Johnson" required maxlength="80"></div>
         <div class="field wide"><label for="email">Work email *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="alex@yourcompany.com" required maxlength="254"></div>
@@ -339,11 +339,11 @@
         <div class="field"><label for="timeZone">Preferred timezone overlap <span>(optional)</span></label><select id="timeZone" name="timeZone"><option value="">Flexible / to discuss</option><option>US Eastern Time</option><option>US Central Time</option><option>US Mountain Time</option><option>US Pacific Time</option><option>Canada Atlantic Time</option><option>Philippine daytime</option><option>Other / not sure yet</option></select></div>
         <div class="field wide"><label for="budget">Expected monthly budget <span>(optional)</span></label><select id="budget" name="budget"><option value="">Prefer to discuss</option><option value="u850">Under $850 USD</option><option value="850-1200">$850 – $1,200 USD</option><option value="1200-2000">$1,200 – $2,000 USD</option><option value="2000p">Over $2,000 USD</option></select></div>
         <div class="field wide"><label for="challenge">What would you like to delegate? <span>(optional)</span></label><textarea id="challenge" name="challenge" rows="4" maxlength="2000" placeholder="Describe the tasks, goals, or problems you're hoping to solve..."></textarea></div>
-        <div class="tjc-form-consent"><label><input type="checkbox" name="emailAcknowledgement" required> I understand this website prepares an email draft. I'll review it and press Send in my email app to submit my inquiry. *</label><p>We don't automatically submit or store this form on this website. See our <a href="privacy.html">privacy information</a>.</p></div>
-        <button class="button button-blue submit-button" type="submit">Prepare my inquiry email <span aria-hidden="true">↗</span></button>
-        <p class="form-note">A mail app must be configured on your device. Submitting this form does not book a meeting or confirm receipt. You can contact us directly at <a href="mailto:connect@jobcollectives.com">connect@jobcollectives.com</a>.</p>
+        <div class="tjc-form-consent"><label><input type="checkbox" name="nexus_consent" required> I agree that Job Collectives may use these details to respond to my inquiry. *</label><p>Your inquiry is used to respond to your request. See our <a href="privacy.html">privacy information</a>.</p></div>
+        <button class="button button-blue submit-button" type="submit">Send my inquiry <span aria-hidden="true">↗</span></button>
+        
         <div class="form-status" role="status" aria-live="polite" tabindex="-1"></div><a class="email-fallback button button-outline" hidden href="mailto:connect@jobcollectives.com">Open my email draft again →</a>
-      </form>
+      </fieldset></form>
     </section>
   </main>
   <footer class="site-footer" id="contact"><div class="footer-inner tjc-footer-v9">
@@ -354,5 +354,6 @@
     <div class="tjc-footer-bottom"><span>© 2026 the job collectives™</span><span>Clear systems. Thoughtful work. Across borders.</span></div>
   </div></footer>
   <a class="mobile-booking button button-primary is-hidden" href="#inquiry">Discuss your VA needs <span aria-hidden="true">↗</span></a>
-</body>
+<script type="module" src="nexus-lead-form.mjs"></script></body>
 </html>
+
